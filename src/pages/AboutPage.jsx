@@ -1,44 +1,13 @@
 import { Link } from "react-router-dom";
 import Icon from "../components/Icon.jsx";
+import InfrastructurePanel from "../components/InfrastructurePanel.jsx";
 import SectionHeading from "../components/SectionHeading.jsx";
 
 function AboutVisual() {
   return (
     <div className="about-visual" data-testid="about-visual">
       <div className="about-visual__grid" />
-      <div className="about-visual__panel">
-        <div className="panel__header">
-          <span />
-          <span />
-          <span /> <b>YOUR INFRASTRUCTURE</b>
-        </div>
-        <div className="panel__content">
-          <div className="panel__side">
-            <span>OVERVIEW</span>
-            <span>NETWORK</span>
-            <span>SECURITY</span>
-            <span>BACKUP</span>
-          </div>
-          <div className="panel__main">
-            <div className="panel__title">Everything, in good hands.</div>
-            <div className="panel__graph">
-              <span className="graph__label">
-                SYSTEM HEALTH <b>Excellent</b>
-              </span>
-              <div className="graph__bars">
-                {Array.from({ length: 16 }, (_, index) => (
-                  <i key={index} />
-                ))}
-              </div>
-            </div>
-            <div className="panel__metrics">
-              <span><i /> Cloud <b>Connected</b></span>
-              <span><i /> Backup <b>Protected</b></span>
-              <span><i /> Network <b>Healthy</b></span>
-            </div>
-          </div>
-        </div>
-      </div>
+      <InfrastructurePanel />
       <div className="about-note">
         <span className="about-note__mark"><Icon name="check" size={18} /></span>
         <span>
