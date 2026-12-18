@@ -1,0 +1,49 @@
+{
+  "hash": "ba1148d2",
+  "configHash": "7b3f8255",
+  "lockfileHash": "18088c1a",
+  "browserHash": "feaa762e",
+  "optimized": {
+    "react": {
+      "src": "../../node_modules/react/index.js",
+      "file": "react.js",
+      "fileHash": "302aab9b",
+      "needsInterop": true
+    },
+    "react-dom/client": {
+      "src": "../../node_modules/react-dom/client.js",
+      "file": "react-dom_client.js",
+      "fileHash": "ace66755",
+      "needsInterop": true
+    },
+    "react-redux": {
+      "src": "../../node_modules/react-redux/dist/react-redux.mjs",
+      "file": "react-redux.js",
+      "fileHash": "e3a43951",
+      "needsInterop": false
+    },
+    "react-router-dom": {
+      "src": "../../node_modules/react-router-dom/dist/index.mjs",
+      "file": "react-router-dom.js",
+      "fileHash": "f9952ce4",
+      "needsInterop": false
+    },
+    "@reduxjs/toolkit": {
+      "src": "../../node_modules/@reduxjs/toolkit/dist/redux-toolkit.modern.mjs",
+      "file": "@reduxjs_toolkit.js",
+      "fileHash": "a587fff1",
+      "needsInterop": false
+    }
+  },
+  "chunks": {
+    "chunk-7JMPCIPH": {
+      "file": "chunk-7JMPCIPH.js"
+    },
+    "chunk-AUTE4YDY": {
+      "file": "chunk-AUTE4YDY.js"
+    },
+    "chunk-EQCVQC35": {
+      "file": "chunk-EQCVQC35.js"
+    }
+  }
+}
