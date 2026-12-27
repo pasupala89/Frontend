@@ -1408,26 +1408,26 @@ textarea:focus-visible {
 .contact-card {
   min-height: 424px;
   padding: 29px 30px 24px;
-  border: 1px solid rgba(230, 235, 246, 0.75);
+  border: 1px solid rgba(255, 255, 255, 0.24);
   border-radius: 12px;
-  color: var(--ink);
-  background: #fff;
+  color: #fff;
+  background: #b42335;
   box-shadow: 0 22px 55px rgba(3, 10, 25, 0.22);
 }
 
 .contact-card__heading h3,
 .form-success h3 {
   margin: 0 0 5px;
-  color: #202c44;
+  color: #fff;
   font-family: "Manrope", sans-serif;
-  font-size: 18px;
+  font-size: 21px;
   font-weight: 800;
   letter-spacing: -0.55px;
 }
 
 .contact-card__heading p {
   margin: 0;
-  color: #778398;
+  color: rgba(255, 255, 255, 0.82);
   font-size: 11px;
 }
 
@@ -1440,7 +1440,7 @@ textarea:focus-visible {
 .contact-form label {
   display: grid;
   gap: 7px;
-  color: #3e4b62;
+  color: #fff;
   font-size: 10px;
   font-weight: 700;
 }
@@ -1497,7 +1497,7 @@ textarea:focus-visible {
 
 .form-note {
   margin: -7px 0 0;
-  color: #8993a3;
+  color: rgba(255, 255, 255, 0.82);
   text-align: center;
   font-size: 9px;
 }
@@ -1524,7 +1524,7 @@ textarea:focus-visible {
 .form-success p {
   max-width: 350px;
   margin: 5px 0 20px;
-  color: #718096;
+  color: rgba(255, 255, 255, 0.86);
   font-size: 12px;
   line-height: 1.7;
 }
@@ -1532,6 +1532,7 @@ textarea:focus-visible {
 .form-success .text-link {
   border: 0;
   padding: 0;
+  color: #fff;
   background: transparent;
   cursor: pointer;
 }
