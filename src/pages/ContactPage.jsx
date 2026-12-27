@@ -133,9 +133,9 @@ export default function ContactPage() {
               <span><small>Email us</small><b>hello@babudatacenter.com</b></span>
               <Icon name="arrowUpRight" size={15} />
             </a>
-            <a href="tel:9346222927" data-testid="contact-phone-link">
+            <a href="tel:1234567890" data-testid="contact-phone-link">
               <span><Icon name="phone" size={19} /></span>
-              <span><small>Give us a call</small><b>9346222927</b></span>
+              <span><small>Give us a call</small><b>1234567890</b></span>
               <Icon name="arrowUpRight" size={15} />
             </a>
             <div className="contact__availability">
